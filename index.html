@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+<body>
+    <!-- Barra navegacion -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container-fluid">
+            <a class="navbar-brand " href="index.html">Mi sitio</a>
+            <button  class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#Menu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="">Proyectos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="">Contato</a></li>
+                </ul>
+
+            </div>
+        </div>
+
+    </nav>
+    <!-- Contenedor principal -->
+     <div class="container my-5">
+
+        <!-- Cabecera -->
+         <div class="text-center mb-5">
+            <h1 class="text-primary">Bienvenido a bootstrap 5.3</h1>
+            <p class="lead">Este es un ejemplo de los ocnppnentes mas ultilizados d bootstrap</p>
+            <span class="badge bg-success">Version educativa</span>
+         </div>
+         <!-- Alertas-->
+          <div class="alert alert-warning text-center" role="alert">
+            Ten paciencia estamos aprendiendo a usar bootstrap 5.3
+          </div>
+          <!-- Grid 3 columnas -->
+           <div class="row">
+            <!-- Columna 1 -->
+             <div class="col-md-4">
+                <div class="card mb-4">
+                    <img class="card-img-top" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZ8Y2PL2yUUsk903OlyKwmsykDmweBT0AF_Q&s" alt="">
+                    <div class="card-body">
+                        <h5 class="card-title">Proyecto 1</h5>
+                        <p class="card-text">Descripcion del proyecto 1</p>
+                        <a href="#" class="btn btn-outline-primary">Ver mas</a>
+                    </div>
+                </div>
+             </div>
+             <!-- Columna 2 -->
+             <div class="col-md-4">
+                <div class="card mb-4">
+                    <img class="card-img-top" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTr0Y8Xh-c_6beNhx8RYxh0Byj8XiCYskawdg&s" alt="">
+                    <div class="card-body">
+                        <h5 class="card-title">Proyecto 2</h5>
+                        <p class="card-text">Descripcion del proyecto 2</p>
+                        <a href="#" class="btn btn-outline-danger">Ver mas</a>
+                    </div>
+                </div>
+             </div>
+             <!-- Columna 3 -->
+             <div class="col-md-4">
+                <div class="card mb-4">
+                    <img class="card-img-top" src="https://customizepress.ca/wp-content/uploads/2017/01/bootstrap-logo.jpg" alt="">
+                    <div class="card-body">
+                        <h5 class="card-title">Proyecto 3</h5>
+                        <p class="card-text">Descripcion del proyecto 3</p>
+                        <a href="#" class="btn btn-outline-warning">Ver mas</a>
+                    </div>
+                </div>
+             </div>
+             
+
+
+
+           </div> 
+           <!-- fin row -->
+
+           <!-- Tabla responsive -->
+
+           <h2 class="mt-5">Ranking de jugadores</h2>
+           <div class="table-responsive">
+            <table class="table table-striped table-hover">
+                <thead class="table-dark">
+                    <tr>
+                        <th>#</th>
+                        <th>Jugador</th>
+                        <th>Puntaje</th>
+                        <th>Estado</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1</td>
+                        <td>breaksz</td>
+                        <td>99999999</td>
+                        <td><span class="badge bg-success">Active</span></td>
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td>Alfredo</td>
+                        <td>9</td>
+                        <td><span class="badge bg-warning text-dark">Inactive</span></td>
+                    </tr>
+                    <tr>
+                        <td>3</td>
+                        <td>breakyfishy</td>
+                        <td>9139482145451316543251</td>
+                        <td><span class="badge bg-danger">Banned</span></td>
+                    </tr>
+                </tbody>
+            </table>
+           </div>
+
+           <!-- Formulario -->
+            <h2 class="mt-5">Formulario de contacto</h2>
+            <form action="" class="row g-3">
+                <div class="col-md-6">
+                    <label for="" class="form-label">Nombre</label>
+                    <input class="form-control" id="nombre" type="text" required>
+                </div>
+                <div class="col-md-6">
+                    <label for="" class="form-label">Correo</label>
+                    <input class="form-control" id="nombre" type="text" required>
+                </div>
+                <div class="col-md-12">
+                    <label for="" class="form-label">Mensaje</label>
+                    <textarea class="form-control" rows="10" name="" id="" required></textarea>
+                </div>
+                <div class="col-12">
+                    <button type="submit" class="btn btn-primary"> Enviar formulario</button>
+                </div>
+            </form>
+     </div>
+     <!-- Footer o pie de pagina -->
+             <footer class="bg-dark text-white text-center py-4 mt-5">
+                <p>&copy; 2025 Todos los derechos reservador a mi</p>
+             </footer>
+
+    <!-- DEBE IR SI O SI AL FINAL DEL BODY -->
+     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    
+    
+</body>
+</html>
